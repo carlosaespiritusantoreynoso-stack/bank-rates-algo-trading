@@ -1,0 +1,15 @@
+model,params,val_precision
+dt,"{""max_depth"": 3}",0.5527
+dt,"{""max_depth"": 5}",0.5395
+dt,"{""max_depth"": 7}",0.5995
+dt,"{""max_depth"": 9}",0.5903
+dt,"{""max_depth"": 11}",0.6061
+dt,"{""max_depth"": 11}  <- chosen",0.6061
+rf,"{""max_depth"": 6, ""n_estimators"": 100}",0.5385
+rf,"{""max_depth"": 10, ""n_estimators"": 100}",0.5401
+rf,"{""max_depth"": 14, ""n_estimators"": 100}",0.5366
+rf,"{""max_depth"": 10, ""n_estimators"": 100}  <- chosen",0.5401
+lr,"{""C"": 0.01}",0.5345
+lr,"{""C"": 0.1}",0.5408
+lr,"{""C"": 1.0}",0.5436
+lr,"{""C"": 1.0}  <- chosen",0.5436

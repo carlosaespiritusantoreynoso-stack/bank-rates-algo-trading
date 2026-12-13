@@ -1,0 +1,7 @@
+# Data and models NEVER go to GitHub (course rule). They live in BANKS_DATA_DIR.
+data_local/
+*.parquet
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.env
